@@ -14,7 +14,7 @@ class CoffeeObservation(Base):
     shop_name: Mapped[str] = mapped_column(String(240))
     address: Mapped[Optional[str]] = mapped_column(String(400), nullable=True)
 
-    # Új mező a márkának
+
     coffee_brand: Mapped[str] = mapped_column(String(100), default="Ismeretlen")
 
     coffee_type: Mapped[str] = mapped_column(String(100))
