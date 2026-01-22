@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Adatbázis és környezet
+data/*.db
+.env
+.idea/
+
+# Streamlit
+.streamlit/config.toml
