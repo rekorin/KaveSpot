@@ -58,3 +58,9 @@ A projekt három fő rétegre tagolódik:
 Futtassa a következő parancsot a gyökérkönyvtárban:
    ```bash
    pytest
+```
+
+## ↗️ Továbbfejlesztési lehetőségek
+*  Felhasználói bejelentkezés
+*  Automatizált értesítés kedvencelt felhasználóknak kedvenc kávék árcsökkenéséről
+*  Elfogyott jelzés a boltoknál adott kávéhoz - restock esetén újratöltve gomb
